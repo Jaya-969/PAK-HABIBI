@@ -1,0 +1,260 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+.container{
+    display: grid;
+    grid-template-areas: "side nav" "side content";
+    grid-template-columns: 15% 85%;
+    grid-template-rows: 70px auto;
+   height: 100vh;
+}
+
+aside{
+    /* width: 250px; */
+    grid-area: side;
+    background-color: #0075c4;
+    height: 100vh;
+     overflow-y: auto;
+     scrollbar-width: none;
+}
+
+aside .logo .profil-user{
+    width: 30px;
+    height: 30px;
+    background-color:#efa00b;
+    border-radius: 5px;
+    margin-left: 20px;
+    color: white;
+    font-weight: bold;
+    line-height: 30px;
+    text-align: center;
+    
+}
+
+aside .logo {
+    background-color: #0267c1;
+    height: 70px;
+    display: flex;
+    text-align: center;
+    align-items: center;
+
+    
+}
+
+aside .logo h1{
+    font-size: 25px;
+    margin-left: 5px;
+    color: white;
+}
+aside .logo h1 span{
+    color: #efa00b;
+}
+aside .logo p{
+    font-size: 10px;
+    font-style: italic;
+}
+
+.menu ul li a {
+    text-decoration: none;
+    height: 40px;
+    display: inline-block;
+    line-height: 40px;
+    width: 100%;
+    color: white;
+    padding-left: 30px;
+    box-sizing: border-box;
+}
+.menu ul li a:hover {
+    background-color: #0267c1;
+    color: #efa00b;
+}
+.menu ul li .active {
+    background-color: #0267c1;
+    color: #efa00b;
+}
+
+aside h3 {
+    font-size: 15px;
+    font-weight: normal;
+    margin-top: 30px;
+    margin-left: 20px;
+    color: #efa00b;
+}
+
+
+nav{
+    grid-area: nav;
+    background-color: #efa00b;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 50px;
+    box-sizing: border-box;
+    text-align: center;
+    line-height: 70px;
+    color: white;
+    
+}
+nav .user{
+    display: flex;
+    gap: 30px;
+}
+
+nav .user h2{
+    font-weight: normal;
+    font-size: 18px;
+}
+nav .user a{
+    font-weight: normal;
+    font-size: 18px;
+    text-decoration: none;
+    color: white;
+}
+
+nav .title{
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.produk{
+    grid-area: content;
+    margin: 0 20px;
+}
+
+.produk .pHeader{
+    margin-top: 10px;
+}
+
+.produk .pToolbar{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+}
+
+.produk .pToolbar a{
+    padding: 6px 17px;
+    background-color: #0075c4;
+    border-radius: 4px;
+    color: white;
+    text-decoration: none;
+}
+
+.produk .pToolbar input{
+    text-align: center;
+    width: 300px;
+    border: 1px solid blue;
+    border-radius: 5px;
+    outline: none;
+}
+
+.produk .pToolbar input:focus{
+    border: 1px solid #efa00b;
+    color: #efa00b;
+}
+
+.produk .produkItem{
+    background-color: grey;
+    padding: 15px;
+    max-width: 100vw;
+    border-radius: 6px;
+}
+
+.produkItem table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.produkItem thead{
+    background-color: #0075c4;
+}
+
+.produkItem thead td{
+    padding: 17px 10px;
+    border-bottom: 2px solid black;
+    text-align: center;
+}
+
+.produk table, .produkItem th, .produkItem td{
+    border: 1px solid black;
+    padding: 10px;
+}
+
+.produk .produkItem a{
+    padding: 6px 17px;
+    text-align: center;
+    background-color: rgb(0, 4, 255);
+    border-radius: 4px;
+    outline: none;
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.produk .produkItem button{
+    padding: 6px 17px;
+    text-align: center;
+    background-color: red;
+    border-radius: 4px;
+    outline: none;
+    color: white;
+    border: none;
+    font-size: 12px;
+}
+
+.produk .produkItem{
+    text-align: center;
+}
+
+.tambahItem h2{
+    font-size: 16px;
+    padding: 10px 20px;
+}
+.tambahItem{
+    background-color: rgba(197, 192, 192, 0.737);
+    margin: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px 30px;
+}
+
+.tambahItem div{
+    padding: 10px;
+    max-width: 1100px;
+}
+
+.tambahItem div input{
+    display: flex;
+    width: 50%;
+    height: 25px;
+    border: 1px solid blue;
+    border-radius: 5px;
+    outline: none;
+}
+
+.aksi a{
+    background-color:#efa00b;
+    color: white;
+    text-decoration: none;
+    padding: 6px 17px;
+    text-align: center;
+    border-radius: 4px;
+    outline: none;
+    font-size: 12px;
+}
+
+.aksi button{
+    padding: 6px 17px;
+    text-align: center;
+    background-color: rgb(0, 42, 255);
+    border-radius: 4px;
+    outline: none;
+    color: white;
+    border: none;
+    font-size: 12px;
+}
